@@ -1,0 +1,924 @@
+{
+  "metadata": {
+    "agent": "CAOS-IWPDA-JI-v1.0",
+    "mode": "LOCAL_ISOLATED_EXPORT_NO_NEO4J_WRITE",
+    "node_count": 80,
+    "edge_count": 62,
+    "node_types_present": [
+      "AccommodationMeasure",
+      "DisabilityProtectionProgramme",
+      "EvaluationIndicator",
+      "EvidenceRecord",
+      "ExposureCategory",
+      "Industry",
+      "Institution",
+      "JudicialDecision",
+      "LegalAidPathway",
+      "OccupationalInjuryScenario",
+      "PolicyIntervention",
+      "PreventionControl",
+      "Regulation",
+      "RegulatoryProvision",
+      "RehabilitationPathway",
+      "WorkerCategory",
+      "WorkplaceHazard"
+    ],
+    "edge_types_present": [
+      "ADDRESSES_HAZARD",
+      "APPLIES_TO",
+      "CONFERS_RIGHT",
+      "CREATES_OBLIGATION",
+      "ENABLES_RETURN_TO_WORK",
+      "EVALUATED_BY",
+      "PROTECTS_WORKER",
+      "PROVIDES_BENEFIT",
+      "PROVIDES_REMEDY_PATHWAY",
+      "REFERS_TO",
+      "REGULATES",
+      "REQUIRES_ACCOMMODATION",
+      "REQUIRES_CONTROL",
+      "SUPPORTED_BY_EVIDENCE",
+      "SUPPORTS_REHABILITATION"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "REG-ID-001",
+      "type": "Regulation",
+      "label": "UU No. 1 Tahun 1970 tentang Keselamatan Kerja",
+      "status": "ACTIVE",
+      "official_url": "https://peraturan.bpk.go.id/Details/47614/uu-no-1-tahun-1970",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-002",
+      "type": "Regulation",
+      "label": "UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan",
+      "status": "ACTIVE",
+      "official_url": "https://peraturan.bpk.go.id/Details/359755/uu-no-27-tahun-2026-pelindungan-ketenagakerjaan",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-003",
+      "type": "Regulation",
+      "label": "UU No. 13 Tahun 2003 tentang Ketenagakerjaan",
+      "status": "REPEALED",
+      "official_url": "https://peraturan.bpk.go.id/Details/43013/uu-no-13-tahun-2003",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-004",
+      "type": "Regulation",
+      "label": "UU No. 6 Tahun 2023 tentang Penetapan Perpu No. 2 Tahun 2022 tentang Cipta Kerja menjadi UU",
+      "status": "PARTIALLY_REPEALED",
+      "official_url": "https://peraturan.bpk.go.id/Details/246523/uu-no-6-tahun-2023",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-005",
+      "type": "Regulation",
+      "label": "UU No. 40 Tahun 2004 tentang Sistem Jaminan Sosial Nasional (SJSN)",
+      "status": "AMENDED",
+      "official_url": "https://peraturan.bpk.go.id/Details/40787/uu-no-40-tahun-2004",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-006",
+      "type": "Regulation",
+      "label": "UU No. 24 Tahun 2011 tentang Badan Penyelenggara Jaminan Sosial (BPJS)",
+      "status": "AMENDED",
+      "official_url": "https://peraturan.bpk.go.id/Details/39268/uu-no-24-tahun-2011",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-007",
+      "type": "Regulation",
+      "label": "UU No. 8 Tahun 2016 tentang Penyandang Disabilitas",
+      "status": "ACTIVE",
+      "official_url": "https://peraturan.bpk.go.id/Details/37251/uu-no-8-tahun-2016",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-008",
+      "type": "Regulation",
+      "label": "UU No. 19 Tahun 2011 tentang Pengesahan UN CRPD",
+      "status": "ACTIVE",
+      "official_url": "https://peraturan.bpk.go.id/Details/39255/uu-no-19-tahun-2011",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-009",
+      "type": "Regulation",
+      "label": "UU No. 16 Tahun 2011 tentang Bantuan Hukum",
+      "status": "ACTIVE",
+      "official_url": "https://peraturan.bpk.go.id/Details/39234/uu-no-16-tahun-2011",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-010",
+      "type": "Regulation",
+      "label": "UU No. 2 Tahun 2004 tentang Penyelesaian Perselisihan Hubungan Industrial (PPHI)",
+      "status": "ACTIVE",
+      "official_url": "https://peraturan.bpk.go.id/Details/40452/uu-no-2-tahun-2004",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-011",
+      "type": "Regulation",
+      "label": "PP No. 50 Tahun 2012 tentang Penerapan Sistem Manajemen K3 (SMK3)",
+      "status": "ACTIVE",
+      "official_url": "https://peraturan.bpk.go.id/Details/5263/pp-no-50-tahun-2012",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-012",
+      "type": "Regulation",
+      "label": "PP No. 44 Tahun 2015 tentang Penyelenggaraan Program JKK dan JKM",
+      "status": "AMENDED",
+      "official_url": "https://peraturan.bpk.go.id/Details/5612/pp-no-44-tahun-2015",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-013",
+      "type": "Regulation",
+      "label": "PP No. 82 Tahun 2019 tentang Perubahan atas PP 44/2015 (JKK & JKM)",
+      "status": "AMENDED",
+      "official_url": "https://peraturan.bpk.go.id/Details/127681/pp-no-82-tahun-2019",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-014",
+      "type": "Regulation",
+      "label": "PP No. 49 Tahun 2023 tentang Perubahan Kedua atas PP 44/2015 (JKK & JKM)",
+      "status": "ACTIVE",
+      "official_url": "https://peraturan.bpk.go.id/Details/266186/pp-no-49-tahun-2023",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-015",
+      "type": "Regulation",
+      "label": "PP No. 60 Tahun 2020 tentang Unit Layanan Disabilitas Bidang Ketenagakerjaan",
+      "status": "ACTIVE",
+      "official_url": "https://peraturan.bpk.go.id/Details/148910/pp-no-60-tahun-2020",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-016",
+      "type": "Regulation",
+      "label": "Perpres No. 7 Tahun 2019 tentang Penyakit Akibat Kerja",
+      "status": "ACTIVE",
+      "official_url": "https://peraturan.bpk.go.id/Details/101622/perpres-no-7-tahun-2019",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-017",
+      "type": "Regulation",
+      "label": "Permenaker No. 13 Tahun 2025 tentang Panitia Pembina K3 (P2K3)",
+      "status": "ACTIVE",
+      "official_url": "https://jdih.kemnaker.go.id/peraturan/detail/2788/peraturan-menteri-ketenagakerjaan-nomor-13-tahun-2025",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-018",
+      "type": "Regulation",
+      "label": "Permenakertrans No. PER.08/MEN/VII/2010 tentang Alat Pelindung Diri",
+      "status": "ACTIVE_UNCONFIRMED_FULL_STATUS",
+      "official_url": "https://peraturan.go.id/id/permenakertrans-no-per-08-men-vii-2010-tahun-2010",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-019",
+      "type": "Regulation",
+      "label": "Permenaker No. 5 Tahun 2018 tentang K3 Lingkungan Kerja",
+      "status": "ACTIVE",
+      "official_url": "https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026",
+      "synthetic": false
+    },
+    {
+      "id": "REG-ID-020",
+      "type": "Regulation",
+      "label": "Permenaker No. 11 Tahun 2026 tentang Tata Cara Pengawasan Ketenagakerjaan (Interface Ref)",
+      "status": "ACTIVE",
+      "official_url": "https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026",
+      "synthetic": false
+    },
+    {
+      "id": "PROV-0001",
+      "type": "RegulatoryProvision",
+      "label": "LEGAL_AID_PATHWAY",
+      "synthetic": true
+    },
+    {
+      "id": "PROV-0002",
+      "type": "RegulatoryProvision",
+      "label": "REPORTING_OBLIGATION",
+      "synthetic": true
+    },
+    {
+      "id": "PROV-0003",
+      "type": "RegulatoryProvision",
+      "label": "LEGAL_AID_PATHWAY",
+      "synthetic": true
+    },
+    {
+      "id": "PROV-0004",
+      "type": "RegulatoryProvision",
+      "label": "EMPLOYER_DUTY",
+      "synthetic": true
+    },
+    {
+      "id": "PROV-0005",
+      "type": "RegulatoryProvision",
+      "label": "REPORTING_OBLIGATION",
+      "synthetic": true
+    },
+    {
+      "id": "PROV-0006",
+      "type": "RegulatoryProvision",
+      "label": "DISABILITY_ACCOMMODATION",
+      "synthetic": true
+    },
+    {
+      "id": "PROV-0007",
+      "type": "RegulatoryProvision",
+      "label": "REPORTING_OBLIGATION",
+      "synthetic": true
+    },
+    {
+      "id": "PROV-0008",
+      "type": "RegulatoryProvision",
+      "label": "SOCIAL_SECURITY",
+      "synthetic": true
+    },
+    {
+      "id": "PROV-0009",
+      "type": "RegulatoryProvision",
+      "label": "REPORTING_OBLIGATION",
+      "synthetic": true
+    },
+    {
+      "id": "PROV-0010",
+      "type": "RegulatoryProvision",
+      "label": "SOCIAL_SECURITY",
+      "synthetic": true
+    },
+    {
+      "id": "JD-MK-168-2023",
+      "type": "JudicialDecision",
+      "label": "Putusan MK Nomor 168/PUU-XXI/2023",
+      "source_url": "https://peraturan.bpk.go.id/Details/359755/uu-no-27-tahun-2026-pelindungan-ketenagakerjaan",
+      "synthetic": false
+    },
+    {
+      "id": "JD-MK-68-2015",
+      "type": "JudicialDecision",
+      "label": "Putusan MK Nomor 68/PUU-XIII/2015",
+      "source_url": "https://peraturan.bpk.go.id/Details/40452/uu-no-2-tahun-2004",
+      "synthetic": false
+    },
+    {
+      "id": "INST-KEMNAKER",
+      "type": "Institution",
+      "label": "Kementerian Ketenagakerjaan RI",
+      "synthetic": false
+    },
+    {
+      "id": "INST-BPJS-TK",
+      "type": "Institution",
+      "label": "BPJS Ketenagakerjaan",
+      "synthetic": false
+    },
+    {
+      "id": "AID-OBH-01",
+      "type": "LegalAidPathway",
+      "label": "Bantuan Hukum (UU 16/2011 OBH Pathway)",
+      "official_url": "https://peraturan.bpk.go.id/Details/39234/uu-no-16-tahun-2011",
+      "synthetic": false
+    },
+    {
+      "id": "IND-0001",
+      "type": "Industry",
+      "label": "Construction",
+      "synthetic": true
+    },
+    {
+      "id": "IND-0002",
+      "type": "Industry",
+      "label": "Manufacturing",
+      "synthetic": true
+    },
+    {
+      "id": "IND-0003",
+      "type": "Industry",
+      "label": "Agriculture",
+      "synthetic": true
+    },
+    {
+      "id": "IND-0004",
+      "type": "Industry",
+      "label": "Fisheries",
+      "synthetic": true
+    },
+    {
+      "id": "IND-0005",
+      "type": "Industry",
+      "label": "Logistics",
+      "synthetic": true
+    },
+    {
+      "id": "HAZ-CAT-01",
+      "type": "WorkplaceHazard",
+      "label": "Physical hazards",
+      "synthetic": true
+    },
+    {
+      "id": "EXPCAT-HAZ-CAT-01",
+      "type": "ExposureCategory",
+      "label": "Exposure: Physical hazards",
+      "synthetic": true
+    },
+    {
+      "id": "CTRLCAT-HAZ-CAT-01",
+      "type": "PreventionControl",
+      "label": "Hierarchy Control: Physical hazards",
+      "synthetic": true
+    },
+    {
+      "id": "HAZ-CAT-02",
+      "type": "WorkplaceHazard",
+      "label": "Chemical exposure",
+      "synthetic": true
+    },
+    {
+      "id": "EXPCAT-HAZ-CAT-02",
+      "type": "ExposureCategory",
+      "label": "Exposure: Chemical exposure",
+      "synthetic": true
+    },
+    {
+      "id": "CTRLCAT-HAZ-CAT-02",
+      "type": "PreventionControl",
+      "label": "Hierarchy Control: Chemical exposure",
+      "synthetic": true
+    },
+    {
+      "id": "HAZ-CAT-03",
+      "type": "WorkplaceHazard",
+      "label": "Biological exposure",
+      "synthetic": true
+    },
+    {
+      "id": "EXPCAT-HAZ-CAT-03",
+      "type": "ExposureCategory",
+      "label": "Exposure: Biological exposure",
+      "synthetic": true
+    },
+    {
+      "id": "CTRLCAT-HAZ-CAT-03",
+      "type": "PreventionControl",
+      "label": "Hierarchy Control: Biological exposure",
+      "synthetic": true
+    },
+    {
+      "id": "HAZ-CAT-04",
+      "type": "WorkplaceHazard",
+      "label": "Ergonomic hazards",
+      "synthetic": true
+    },
+    {
+      "id": "EXPCAT-HAZ-CAT-04",
+      "type": "ExposureCategory",
+      "label": "Exposure: Ergonomic hazards",
+      "synthetic": true
+    },
+    {
+      "id": "CTRLCAT-HAZ-CAT-04",
+      "type": "PreventionControl",
+      "label": "Hierarchy Control: Ergonomic hazards",
+      "synthetic": true
+    },
+    {
+      "id": "HAZ-CAT-05",
+      "type": "WorkplaceHazard",
+      "label": "Psychosocial hazards",
+      "synthetic": true
+    },
+    {
+      "id": "EXPCAT-HAZ-CAT-05",
+      "type": "ExposureCategory",
+      "label": "Exposure: Psychosocial hazards",
+      "synthetic": true
+    },
+    {
+      "id": "CTRLCAT-HAZ-CAT-05",
+      "type": "PreventionControl",
+      "label": "Hierarchy Control: Psychosocial hazards",
+      "synthetic": true
+    },
+    {
+      "id": "INC-0001",
+      "type": "OccupationalInjuryScenario",
+      "label": "WORKPLACE_INCIDENT",
+      "synthetic": true
+    },
+    {
+      "id": "INC-0002",
+      "type": "OccupationalInjuryScenario",
+      "label": "WORKPLACE_INCIDENT",
+      "synthetic": true
+    },
+    {
+      "id": "INC-0003",
+      "type": "OccupationalInjuryScenario",
+      "label": "OCCUPATIONAL_INJURY",
+      "synthetic": true
+    },
+    {
+      "id": "PROG-001",
+      "type": "DisabilityProtectionProgramme",
+      "label": "JKK (Jaminan Kecelakaan Kerja)",
+      "synthetic": false
+    },
+    {
+      "id": "PROG-002",
+      "type": "DisabilityProtectionProgramme",
+      "label": "JKM (Jaminan Kematian)",
+      "synthetic": false
+    },
+    {
+      "id": "PROG-003",
+      "type": "DisabilityProtectionProgramme",
+      "label": "JHT Interface (Jaminan Hari Tua)",
+      "synthetic": false
+    },
+    {
+      "id": "PROG-004",
+      "type": "DisabilityProtectionProgramme",
+      "label": "JP Interface (Jaminan Pensiun)",
+      "synthetic": false
+    },
+    {
+      "id": "REHAB-0001",
+      "type": "RehabilitationPathway",
+      "label": "COMMUNITY_SUPPORT",
+      "synthetic": true
+    },
+    {
+      "id": "REHAB-0002",
+      "type": "RehabilitationPathway",
+      "label": "COMMUNITY_SUPPORT",
+      "synthetic": true
+    },
+    {
+      "id": "REHAB-0003",
+      "type": "RehabilitationPathway",
+      "label": "COMMUNITY_SUPPORT",
+      "synthetic": true
+    },
+    {
+      "id": "ACC-0001",
+      "type": "AccommodationMeasure",
+      "label": "PHYSICAL",
+      "synthetic": true
+    },
+    {
+      "id": "ACC-0002",
+      "type": "AccommodationMeasure",
+      "label": "FLEX_WORK",
+      "synthetic": true
+    },
+    {
+      "id": "ACC-0003",
+      "type": "AccommodationMeasure",
+      "label": "PHYSICAL",
+      "synthetic": true
+    },
+    {
+      "id": "WRK-CAT-01",
+      "type": "WorkerCategory",
+      "label": "Informal & Vulnerable Workers (Aggregate)",
+      "synthetic": true
+    },
+    {
+      "id": "POL-0001",
+      "type": "PolicyIntervention",
+      "label": "PREVENTIVE_INVESTMENT",
+      "synthetic": true
+    },
+    {
+      "id": "POL-0002",
+      "type": "PolicyIntervention",
+      "label": "AFFORDABLE_PPE",
+      "synthetic": true
+    },
+    {
+      "id": "POL-0003",
+      "type": "PolicyIntervention",
+      "label": "PLAIN_LANG_TRAINING",
+      "synthetic": true
+    },
+    {
+      "id": "EV-0001",
+      "type": "EvidenceRecord",
+      "label": "STATUTE",
+      "synthetic": false,
+      "citation_url": "https://peraturan.bpk.go.id/Details/47614/uu-no-1-tahun-1970"
+    },
+    {
+      "id": "EV-0002",
+      "type": "EvidenceRecord",
+      "label": "STATUTE",
+      "synthetic": false,
+      "citation_url": "https://peraturan.bpk.go.id/Details/359755/uu-no-27-tahun-2026-pelindungan-ketenagakerjaan"
+    },
+    {
+      "id": "EV-0003",
+      "type": "EvidenceRecord",
+      "label": "STATUTE",
+      "synthetic": false,
+      "citation_url": "https://peraturan.bpk.go.id/Details/43013/uu-no-13-tahun-2003"
+    },
+    {
+      "id": "KPI-01",
+      "type": "EvaluationIndicator",
+      "label": "Synthetic hazard distribution by sector and rights domain",
+      "synthetic": true
+    },
+    {
+      "id": "KPI-02",
+      "type": "EvaluationIndicator",
+      "label": "Share of synthetic scenarios with documented preventive controls",
+      "synthetic": true
+    },
+    {
+      "id": "KPI-03",
+      "type": "EvaluationIndicator",
+      "label": "PPE affordability ratio across vulnerable/low-income scenarios",
+      "synthetic": true
+    },
+    {
+      "id": "KPI-04",
+      "type": "EvaluationIndicator",
+      "label": "Safety and statutory-rights training accessibility rate",
+      "synthetic": true
+    },
+    {
+      "id": "KPI-05",
+      "type": "EvaluationIndicator",
+      "label": "Incident reporting completeness and evidentiary-readiness score",
+      "synthetic": true
+    }
+  ],
+  "edges": [
+    {
+      "source": "REG-ID-001",
+      "target": "PROV-0001",
+      "type": "CREATES_OBLIGATION",
+      "source_url": "https://peraturan.bpk.go.id/Details/47614/uu-no-1-tahun-1970"
+    },
+    {
+      "source": "PROV-0001",
+      "target": "WRK-CAT-01",
+      "type": "CONFERS_RIGHT",
+      "source_url": "https://peraturan.bpk.go.id/Details/47614/uu-no-1-tahun-1970"
+    },
+    {
+      "source": "REG-ID-002",
+      "target": "PROV-0002",
+      "type": "CREATES_OBLIGATION",
+      "source_url": "https://peraturan.bpk.go.id/Details/359755/uu-no-27-tahun-2026-pelindungan-ketenagakerjaan"
+    },
+    {
+      "source": "PROV-0002",
+      "target": "WRK-CAT-01",
+      "type": "CONFERS_RIGHT",
+      "source_url": "https://peraturan.bpk.go.id/Details/359755/uu-no-27-tahun-2026-pelindungan-ketenagakerjaan"
+    },
+    {
+      "source": "REG-ID-003",
+      "target": "PROV-0003",
+      "type": "CREATES_OBLIGATION",
+      "source_url": "https://peraturan.bpk.go.id/Details/43013/uu-no-13-tahun-2003"
+    },
+    {
+      "source": "PROV-0003",
+      "target": "WRK-CAT-01",
+      "type": "CONFERS_RIGHT",
+      "source_url": "https://peraturan.bpk.go.id/Details/43013/uu-no-13-tahun-2003"
+    },
+    {
+      "source": "REG-ID-004",
+      "target": "PROV-0004",
+      "type": "CREATES_OBLIGATION",
+      "source_url": "https://peraturan.bpk.go.id/Details/246523/uu-no-6-tahun-2023"
+    },
+    {
+      "source": "PROV-0004",
+      "target": "WRK-CAT-01",
+      "type": "CONFERS_RIGHT",
+      "source_url": "https://peraturan.bpk.go.id/Details/246523/uu-no-6-tahun-2023"
+    },
+    {
+      "source": "REG-ID-005",
+      "target": "PROV-0005",
+      "type": "CREATES_OBLIGATION",
+      "source_url": "https://peraturan.bpk.go.id/Details/40787/uu-no-40-tahun-2004"
+    },
+    {
+      "source": "PROV-0005",
+      "target": "WRK-CAT-01",
+      "type": "CONFERS_RIGHT",
+      "source_url": "https://peraturan.bpk.go.id/Details/40787/uu-no-40-tahun-2004"
+    },
+    {
+      "source": "REG-ID-006",
+      "target": "PROV-0006",
+      "type": "CREATES_OBLIGATION",
+      "source_url": "https://peraturan.bpk.go.id/Details/39268/uu-no-24-tahun-2011"
+    },
+    {
+      "source": "PROV-0006",
+      "target": "WRK-CAT-01",
+      "type": "CONFERS_RIGHT",
+      "source_url": "https://peraturan.bpk.go.id/Details/39268/uu-no-24-tahun-2011"
+    },
+    {
+      "source": "REG-ID-007",
+      "target": "PROV-0007",
+      "type": "CREATES_OBLIGATION",
+      "source_url": "https://peraturan.bpk.go.id/Details/37251/uu-no-8-tahun-2016"
+    },
+    {
+      "source": "PROV-0007",
+      "target": "WRK-CAT-01",
+      "type": "CONFERS_RIGHT",
+      "source_url": "https://peraturan.bpk.go.id/Details/37251/uu-no-8-tahun-2016"
+    },
+    {
+      "source": "REG-ID-008",
+      "target": "PROV-0008",
+      "type": "CREATES_OBLIGATION",
+      "source_url": "https://peraturan.bpk.go.id/Details/39255/uu-no-19-tahun-2011"
+    },
+    {
+      "source": "PROV-0008",
+      "target": "WRK-CAT-01",
+      "type": "CONFERS_RIGHT",
+      "source_url": "https://peraturan.bpk.go.id/Details/39255/uu-no-19-tahun-2011"
+    },
+    {
+      "source": "REG-ID-009",
+      "target": "PROV-0009",
+      "type": "CREATES_OBLIGATION",
+      "source_url": "https://peraturan.bpk.go.id/Details/39234/uu-no-16-tahun-2011"
+    },
+    {
+      "source": "PROV-0009",
+      "target": "WRK-CAT-01",
+      "type": "CONFERS_RIGHT",
+      "source_url": "https://peraturan.bpk.go.id/Details/39234/uu-no-16-tahun-2011"
+    },
+    {
+      "source": "REG-ID-010",
+      "target": "PROV-0010",
+      "type": "CREATES_OBLIGATION",
+      "source_url": "https://peraturan.bpk.go.id/Details/40452/uu-no-2-tahun-2004"
+    },
+    {
+      "source": "PROV-0010",
+      "target": "WRK-CAT-01",
+      "type": "CONFERS_RIGHT",
+      "source_url": "https://peraturan.bpk.go.id/Details/40452/uu-no-2-tahun-2004"
+    },
+    {
+      "source": "JD-MK-168-2023",
+      "target": "REG-ID-002",
+      "type": "SUPPORTED_BY_EVIDENCE",
+      "source_url": "https://peraturan.bpk.go.id/Details/359755/uu-no-27-tahun-2026-pelindungan-ketenagakerjaan"
+    },
+    {
+      "source": "REG-ID-009",
+      "target": "AID-OBH-01",
+      "type": "PROVIDES_REMEDY_PATHWAY",
+      "source_url": "https://peraturan.bpk.go.id/Details/39234/uu-no-16-tahun-2011"
+    },
+    {
+      "source": "AID-OBH-01",
+      "target": "INST-KEMNAKER",
+      "type": "REFERS_TO"
+    },
+    {
+      "source": "REG-ID-001",
+      "target": "IND-0001",
+      "type": "REGULATES",
+      "source_url": "https://peraturan.bpk.go.id/Details/47614/uu-no-1-tahun-1970"
+    },
+    {
+      "source": "REG-ID-001",
+      "target": "IND-0001",
+      "type": "APPLIES_TO",
+      "source_url": "https://peraturan.bpk.go.id/Details/47614/uu-no-1-tahun-1970"
+    },
+    {
+      "source": "REG-ID-001",
+      "target": "IND-0002",
+      "type": "REGULATES",
+      "source_url": "https://peraturan.bpk.go.id/Details/47614/uu-no-1-tahun-1970"
+    },
+    {
+      "source": "REG-ID-001",
+      "target": "IND-0002",
+      "type": "APPLIES_TO",
+      "source_url": "https://peraturan.bpk.go.id/Details/47614/uu-no-1-tahun-1970"
+    },
+    {
+      "source": "REG-ID-001",
+      "target": "IND-0003",
+      "type": "REGULATES",
+      "source_url": "https://peraturan.bpk.go.id/Details/47614/uu-no-1-tahun-1970"
+    },
+    {
+      "source": "REG-ID-001",
+      "target": "IND-0003",
+      "type": "APPLIES_TO",
+      "source_url": "https://peraturan.bpk.go.id/Details/47614/uu-no-1-tahun-1970"
+    },
+    {
+      "source": "REG-ID-001",
+      "target": "IND-0004",
+      "type": "REGULATES",
+      "source_url": "https://peraturan.bpk.go.id/Details/47614/uu-no-1-tahun-1970"
+    },
+    {
+      "source": "REG-ID-001",
+      "target": "IND-0004",
+      "type": "APPLIES_TO",
+      "source_url": "https://peraturan.bpk.go.id/Details/47614/uu-no-1-tahun-1970"
+    },
+    {
+      "source": "REG-ID-001",
+      "target": "IND-0005",
+      "type": "REGULATES",
+      "source_url": "https://peraturan.bpk.go.id/Details/47614/uu-no-1-tahun-1970"
+    },
+    {
+      "source": "REG-ID-001",
+      "target": "IND-0005",
+      "type": "APPLIES_TO",
+      "source_url": "https://peraturan.bpk.go.id/Details/47614/uu-no-1-tahun-1970"
+    },
+    {
+      "source": "HAZ-CAT-01",
+      "target": "CTRLCAT-HAZ-CAT-01",
+      "type": "REQUIRES_CONTROL"
+    },
+    {
+      "source": "POL-0001",
+      "target": "HAZ-CAT-01",
+      "type": "ADDRESSES_HAZARD"
+    },
+    {
+      "source": "HAZ-CAT-02",
+      "target": "CTRLCAT-HAZ-CAT-02",
+      "type": "REQUIRES_CONTROL"
+    },
+    {
+      "source": "POL-0001",
+      "target": "HAZ-CAT-02",
+      "type": "ADDRESSES_HAZARD"
+    },
+    {
+      "source": "HAZ-CAT-03",
+      "target": "CTRLCAT-HAZ-CAT-03",
+      "type": "REQUIRES_CONTROL"
+    },
+    {
+      "source": "POL-0001",
+      "target": "HAZ-CAT-03",
+      "type": "ADDRESSES_HAZARD"
+    },
+    {
+      "source": "HAZ-CAT-04",
+      "target": "CTRLCAT-HAZ-CAT-04",
+      "type": "REQUIRES_CONTROL"
+    },
+    {
+      "source": "POL-0001",
+      "target": "HAZ-CAT-04",
+      "type": "ADDRESSES_HAZARD"
+    },
+    {
+      "source": "HAZ-CAT-05",
+      "target": "CTRLCAT-HAZ-CAT-05",
+      "type": "REQUIRES_CONTROL"
+    },
+    {
+      "source": "POL-0001",
+      "target": "HAZ-CAT-05",
+      "type": "ADDRESSES_HAZARD"
+    },
+    {
+      "source": "PROG-001",
+      "target": "WRK-CAT-01",
+      "type": "PROVIDES_BENEFIT",
+      "source_url": "https://peraturan.bpk.go.id/Details/266186/pp-no-49-tahun-2023"
+    },
+    {
+      "source": "PROG-002",
+      "target": "WRK-CAT-01",
+      "type": "PROVIDES_BENEFIT",
+      "source_url": "https://peraturan.bpk.go.id/Details/266186/pp-no-49-tahun-2023"
+    },
+    {
+      "source": "PROG-003",
+      "target": "WRK-CAT-01",
+      "type": "PROVIDES_BENEFIT",
+      "source_url": "https://peraturan.bpk.go.id/Details/40787/uu-no-40-tahun-2004"
+    },
+    {
+      "source": "PROG-004",
+      "target": "WRK-CAT-01",
+      "type": "PROVIDES_BENEFIT",
+      "source_url": "https://peraturan.bpk.go.id/Details/40787/uu-no-40-tahun-2004"
+    },
+    {
+      "source": "REHAB-0001",
+      "target": "WRK-CAT-01",
+      "type": "SUPPORTS_REHABILITATION"
+    },
+    {
+      "source": "REHAB-0001",
+      "target": "ACC-0001",
+      "type": "ENABLES_RETURN_TO_WORK"
+    },
+    {
+      "source": "REHAB-0002",
+      "target": "WRK-CAT-01",
+      "type": "SUPPORTS_REHABILITATION"
+    },
+    {
+      "source": "REHAB-0002",
+      "target": "ACC-0001",
+      "type": "ENABLES_RETURN_TO_WORK"
+    },
+    {
+      "source": "REHAB-0003",
+      "target": "WRK-CAT-01",
+      "type": "SUPPORTS_REHABILITATION"
+    },
+    {
+      "source": "REHAB-0003",
+      "target": "ACC-0001",
+      "type": "ENABLES_RETURN_TO_WORK"
+    },
+    {
+      "source": "REG-ID-007",
+      "target": "ACC-0001",
+      "type": "REQUIRES_ACCOMMODATION",
+      "source_url": "https://peraturan.bpk.go.id/Details/37251/uu-no-8-tahun-2016"
+    },
+    {
+      "source": "REG-ID-007",
+      "target": "ACC-0002",
+      "type": "REQUIRES_ACCOMMODATION",
+      "source_url": "https://peraturan.bpk.go.id/Details/37251/uu-no-8-tahun-2016"
+    },
+    {
+      "source": "REG-ID-007",
+      "target": "ACC-0003",
+      "type": "REQUIRES_ACCOMMODATION",
+      "source_url": "https://peraturan.bpk.go.id/Details/37251/uu-no-8-tahun-2016"
+    },
+    {
+      "source": "REG-ID-002",
+      "target": "WRK-CAT-01",
+      "type": "PROTECTS_WORKER",
+      "source_url": "https://peraturan.bpk.go.id/Details/359755/uu-no-27-tahun-2026-pelindungan-ketenagakerjaan"
+    },
+    {
+      "source": "POL-0001",
+      "target": "KPI-01",
+      "type": "EVALUATED_BY"
+    },
+    {
+      "source": "POL-0001",
+      "target": "KPI-02",
+      "type": "EVALUATED_BY"
+    },
+    {
+      "source": "POL-0001",
+      "target": "KPI-03",
+      "type": "EVALUATED_BY"
+    },
+    {
+      "source": "POL-0001",
+      "target": "KPI-04",
+      "type": "EVALUATED_BY"
+    },
+    {
+      "source": "POL-0001",
+      "target": "KPI-05",
+      "type": "EVALUATED_BY"
+    }
+  ]
+}

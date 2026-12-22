@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this synthetic pilot dataset or framework, please cite it as below."
+title: "CAOS-IWPDA-JI v1.0 (Micro-Agent 48): Community Affordable Occupational Safety & Disability Justice"
+version: "1.0.0-s0"
+date-released: "2026-12-22"
+authors:
+  - name: "JPAIS-IJC Justice Innovation & Social Recovery Lab"
+license: MIT

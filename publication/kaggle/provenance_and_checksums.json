@@ -1,0 +1,40 @@
+{
+  "agent": "CAOS-IWPDA-JI-v1.0",
+  "dataset_version": "1.0.0-s0",
+  "seed": 4248,
+  "kaggle_title_length": 37,
+  "files": {
+    "csv.zip": {
+      "bytes": 114079,
+      "sha256": "5e18e67a296f0e2b6c0c570a52eb761ded4ab4d6eb9dbe77f8eba92e02539d67"
+    },
+    "dataset-metadata.json": {
+      "bytes": 833,
+      "sha256": "bcd2af36980e205d394914c2ee47c83c38e907f284b0233407778edcec0a724a"
+    },
+    "knowledge_graph.json": {
+      "bytes": 26104,
+      "sha256": "3dbcd6d1e742bf54f15f5a97679318fd5e2d127ab07537f32f3e19d1012ff6c9"
+    },
+    "kpi_summary.json": {
+      "bytes": 2662,
+      "sha256": "8976e11203cae410b5dc2ad49582c5f0e01439c64893f56ab9f18a79c652eb1e"
+    },
+    "parquet.zip": {
+      "bytes": 165261,
+      "sha256": "17111fbf517acbd0a5e4ee4c37159999e60be5038b2e484808a92a4faf6355c3"
+    },
+    "phase4_policy_simulation_results.json": {
+      "bytes": 4842,
+      "sha256": "7dcacb643224177f4f737bcb82c66d1b4c0224c8a9d057b871303dee06c10d95"
+    },
+    "phase4_policy_simulation_summary.csv": {
+      "bytes": 1921,
+      "sha256": "8e578c2631e85a065e7374b995b927ce70c1ff69600ec751cbeaec651fab31cd"
+    },
+    "schema_manifest.json": {
+      "bytes": 32522,
+      "sha256": "e4af09d764501f0b1f1f7cbb423dd921eeab53897b7e3205af9cd89ee2fb67c0"
+    }
+  }
+}

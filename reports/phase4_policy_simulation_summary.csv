@@ -1,0 +1,9 @@
+scenario_id,policy_lever,primary_metric,baseline_value,modeled_effect_p10,modeled_effect_p50,modeled_effect_p90,cost_tier,eval_indicator,unintended_risk,synthetic,causal_claim_prohibited
+SIM-02,Cooperative Compliant PPE Access,ppe_burden_reduction_pct,0.1313,0.2477,0.3102,0.3723,LOW,KPI-03 (PPE Affordability Ratio),Over-reliance on PPE instead of upstream hazard elimination if unmonitored,True,True
+SIM-01,Upstream Preventive Investment,residual_risk_reduction_pct,7.3698,0.2238,0.2804,0.3363,MODERATE,KPI-02 (Upstream Control Share),Short-term downtime for micro-enterprises during engineering retrofit,True,True
+SIM-06,Non-Retaliatory Safe Reporting,reporting_confidence_gain_pct,0.5819,0.2205,0.2693,0.3191,ZERO_COST_COMMUNITY,KPI-05 & KPI-06 (Evidentiary & Non-Retaliation),Initial surge in reported near-misses misread as rising danger,True,True
+SIM-03,Plain/Local-Language K3 Training,training_access_gain_pp,0.36,0.1994,0.2503,0.2987,ZERO_COST_COMMUNITY,KPI-04 (Training Accessibility Rate),Training fatigue without accompanying workplace hazard fixes,True,True
+SIM-08,Reasonable Accommodation Incentives,barrier_reduction_gain_pp,0.5665,0.1901,0.2404,0.2891,LOW,KPI-14 (Accommodation Barrier Reduction),Inconsistent implementation across informal vs. formal workplaces,True,True
+SIM-04,Exposure Transparency & Right-to-Know,rtk_coverage_gain_pp,0.4133,0.1888,0.233,0.2828,LOW,KPI-07 (Right-to-Know Coverage),Fear of workplace stigma or informal employer pushback without protections,True,True
+SIM-07,Phased Rehab & Return-to-Work Access,income_shock_mitigation_pct,0.5153,0.1783,0.226,0.2735,MODERATE,"KPI-12, KPI-13 & KPI-15",Premature return-to-work pressure if safeguards are weak,True,True
+SIM-05,MSE Shared K3 Compliance Support,justice_gap_reduction_pct,0.6187,0.1575,0.2018,0.2448,LOW,KPI-16 & KPI-17 (MSE Support & Justice Gap),Administrative checklist fatigue if guides are overly technical,True,True

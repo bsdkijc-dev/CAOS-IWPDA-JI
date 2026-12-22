@@ -1,0 +1,108 @@
+{
+  "metadata": {
+    "agent": "CAOS-IWPDA-JI-v1.0",
+    "note": "SYNTHETIC_SCENARIO_ONLY metrics are NOT real Indonesian population statistics."
+  },
+  "kpis": {
+    "KPI-01": {
+      "value": 500,
+      "unit": "synthetic_hazard_records",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    },
+    "KPI-02": {
+      "value": 0.6,
+      "unit": "share_upstream_controls",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    },
+    "KPI-03": {
+      "value": 0.1313,
+      "unit": "mean_cost_to_income_ratio",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    },
+    "KPI-04": {
+      "value": 0.36,
+      "unit": "share_accessible",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    },
+    "KPI-05": {
+      "value": 0.5118,
+      "unit": "mean_readiness_0_1",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    },
+    "KPI-06": {
+      "value": 2.9097,
+      "unit": "mean_confidence_1_5",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    },
+    "KPI-07": {
+      "value": 0.4133,
+      "unit": "share_right_to_know",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    },
+    "KPI-08": {
+      "value": null,
+      "unit": "official_injury_rate",
+      "scope": "OFFICIAL_STAT_GAP"
+    },
+    "KPI-09": {
+      "value": null,
+      "unit": "official_od_rate",
+      "scope": "OFFICIAL_STAT_GAP"
+    },
+    "KPI-10": {
+      "value": null,
+      "unit": "official_exposure_monitoring_coverage",
+      "scope": "OFFICIAL_STAT_GAP"
+    },
+    "KPI-11": {
+      "value": 8,
+      "unit": "verified_public_programmes",
+      "scope": "OFFICIAL_PORTAL"
+    },
+    "KPI-12": {
+      "value": 0.5442,
+      "unit": "mean_clarity_0_1",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    },
+    "KPI-13": {
+      "value": 0.4133,
+      "unit": "share_with_retention_safeguard",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    },
+    "KPI-14": {
+      "value": 0.5665,
+      "unit": "mean_barrier_reduction_0_1",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    },
+    "KPI-15": {
+      "value": 0.5153,
+      "unit": "mean_income_drop_pct",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    },
+    "KPI-16": {
+      "value": 150,
+      "unit": "mse_support_scenarios",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    },
+    "KPI-17": {
+      "value": 0.6187,
+      "unit": "mean_justice_gap_0_1",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    },
+    "KPI-18": {
+      "value": 20,
+      "unit": "verified_regulatory_instruments",
+      "scope": "OFFICIAL_PORTAL"
+    },
+    "KPI-19": {
+      "value": 1.0,
+      "unit": "share_transparent_assumptions",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    },
+    "KPI-20": {
+      "value": 1.0,
+      "unit": "schema_completeness_share",
+      "scope": "SYNTHETIC_SCENARIO_ONLY"
+    }
+  }
+}

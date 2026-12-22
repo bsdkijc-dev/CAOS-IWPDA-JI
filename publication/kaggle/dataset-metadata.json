@@ -1,0 +1,12 @@
+{
+  "title": "CAOS-IWPDA-JI 48 OSH Disability Pilot",
+  "id": "judicialcollege/caos-48-osh-disability-justice-pilot",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "isPrivate": true,
+  "subtitle": "Synthetic OSH & disability-rights justice pilot (32 tables, seed=4248)",
+  "description": "CAOS-IWPDA-JI v1.0 (Micro-Agent 48) S0_SYNTHETIC pilot dataset from the JPAIS-IJC Justice Innovation & Social Recovery Lab. Contains 32 relational tables (5,770 rows, seed=4248) in CSV and Parquet, an isolated JPAIS-compatible knowledge graph (80 nodes/17 types, 62 edges/15 types), 20 KPI definitions (official stat gaps kept null), and Phase 4 synthetic policy simulations. Research prototype only: not legal advice, a certified K3 inspection, a medical diagnosis, or an individual benefit eligibility determination. Zero PII."
+}
